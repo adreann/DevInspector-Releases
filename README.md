@@ -6,11 +6,11 @@
 
 **A Windows app that audits websites and code, and shows what to fix first.**
 
-![Version 0.2.0](https://img.shields.io/badge/version-0.2.0-e02616)
+![Version 0.3.0](https://img.shields.io/badge/version-0.3.0-e02616)
 ![Windows 11](https://img.shields.io/badge/Windows-11-17110f)
-![Private, access on request](https://img.shields.io/badge/access-on_request-17110f)
+![Opens with a personal key](https://img.shields.io/badge/access-personal_key-17110f)
 
-[What it does](#what-it-does) · [Built with](#built-with) · [**Ask for access**](#want-to-use-it)
+[What it does](#what-it-does) · [Built with](#built-with) · [**Get a key**](#want-to-use-it)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="images/audit-light.jpg">
@@ -20,7 +20,7 @@
 </div>
 
 > [!IMPORTANT]
-> **DevInspector is private.** There is no public download, and the source code is not published. If you would like to use it, please [contact me first](#want-to-use-it).
+> **DevInspector opens only with a personal key from me.** You can download it, but please [contact me first](#want-to-use-it) if you would like to use it. The source code is not published.
 
 ## What it does
 
@@ -58,7 +58,12 @@ Claude, Gemini, ChatGPT, DeepSeek or a model on your own PC can explain a findin
 
 ## Want to use it?
 
-Please message me **before** using DevInspector, and tell me who you are and what you would like to audit. If it is a good fit, I will send you the installer myself.
+1. **Message me** and tell me who you are and what you would like to audit.
+2. **Install it.** Download the file that ends with `setup.exe` from the [newest release](../../releases/latest). It needs Windows 11, 64 bit. Windows warns that it does not know the maker, because the installer has no paid certificate. Only continue if you downloaded it from this page.
+3. **Send me the code** that DevInspector shows when it starts.
+4. **Paste the key** I send back. It opens DevInspector on that PC only. I decide who gets a key and for how long.
+
+Where to reach me:
 
 - **WhatsApp:** [send me a message](https://wa.link/icdp6r)
 - **LinkedIn:** [Adrian on LinkedIn](https://www.linkedin.com/in/muhammad-aqiff-adrian-206447228/)
