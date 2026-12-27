@@ -31,7 +31,7 @@ Point it at a folder, a ZIP archive, a website or a public GitHub repository. It
 | **Security and release** | Cybersecurity, privacy, deployment |
 | **Interface** | Design, responsive layout, accessibility, browser compatibility |
 | **Code** | Code quality, testing, architecture, API, database |
-| **Live site** | Performance, SEO, site health |
+| **Live site** | Performance, SEO, site inspection |
 
 ### See whether it got better
 
